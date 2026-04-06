@@ -1,0 +1,88 @@
+================================================================================
+APP STORE REVIEWS ANALYSIS - MANAGEMENT SUMMARY
+================================================================================
+
+Generated: 2026-04-07 01:16:13
+App ID: sample.app
+
+OVERALL STATISTICS
+--------------------------------------------------------------------------------
+Total Reviews Analyzed: 100
+Average Rating: 3.73 / 5.0
+Date Range: 2026-02-07 01:16:10.482924 to 2026-04-07 01:16:10.482924
+
+RATING DISTRIBUTION
+--------------------------------------------------------------------------------
+★★★★★ (5-star): 44 reviews (44.0%)
+★★★★ (4-star): 22 reviews (22.0%)
+★★★ (3-star): 12 reviews (12.0%)
+★★ (2-star): 7 reviews (7.0%)
+★ (1-star): 15 reviews (15.0%)
+
+SENTIMENT ANALYSIS
+--------------------------------------------------------------------------------
+Positive: 73 reviews (73.0%)
+Neutral: 20 reviews (20.0%)
+Negative: 7 reviews (7.0%)
+
+TOP PAIN POINTS (Most Common Words in 1-Star Reviews)
+--------------------------------------------------------------------------------
+ 1. thanks               -   3 mentions
+ 2. cannot               -   3 mentions
+ 3. send                 -   3 mentions
+ 4. messages             -   3 mentions
+ 5. would                -   3 mentions
+ 6. recommend            -   3 mentions
+ 7. app                  -   2 mentions
+ 8. privacy              -   2 mentions
+ 9. concerns             -   2 mentions
+10. please               -   2 mentions
+11. fix                  -   2 mentions
+12. battery              -   2 mentions
+13. drain                -   2 mentions
+14. issue                -   2 mentions
+15. slow                 -   2 mentions
+
+TOP PRAISES (Most Common Words in 5-Star Reviews)
+--------------------------------------------------------------------------------
+ 1. highly               -  16 mentions
+ 2. recommended          -  16 mentions
+ 3. app                  -   7 mentions
+ 4. amazing              -   6 mentions
+ 5. experience           -   6 mentions
+ 6. thanks               -   6 mentions
+ 7. excellent            -   6 mentions
+ 8. design               -   6 mentions
+ 9. best                 -   5 mentions
+10. ever                 -   5 mentions
+11. please               -   5 mentions
+12. fix                  -   5 mentions
+13. smooth               -   4 mentions
+14. performance          -   4 mentions
+15. intuitive            -   4 mentions
+
+COMMON PHRASES (Top Bigrams)
+--------------------------------------------------------------------------------
+ 1. 'highly recommended            ' -  23 times
+ 2. 'excellent design              ' -  12 times
+ 3. 'please fix                    ' -  10 times
+ 4. 'amazing experience            ' -   8 times
+ 5. 'would recommend               ' -   8 times
+ 6. 'best app                      ' -   7 times
+ 7. 'app ever                      ' -   7 times
+ 8. 'intuitive interface           ' -   7 times
+ 9. 'smooth performance            ' -   5 times
+10. 'works perfectly               ' -   5 times
+11. 'love app                      ' -   4 times
+12. 'great features                ' -   4 times
+13. 'cannot send                   ' -   3 times
+14. 'send messages                 ' -   3 times
+15. 'fast reliable                 ' -   3 times
+
+ACTIONABLE INSIGHTS
+--------------------------------------------------------------------------------
+🔍 PRIMARY COMPLAINT: 'thanks' appears most in 1-star reviews
+
+================================================================================
+END OF SUMMARY
+================================================================================
